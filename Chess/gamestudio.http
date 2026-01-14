@@ -1,0 +1,13 @@
+#POST http://localhost:8080/api/score
+#Content-Type: application/json
+#
+#{
+#  "game": "chess",
+#  "player": "Evgen",
+#  "points": 100,
+#  "playedOn": "2019-03-25T12:40:33"
+#}
+#
+#GET http://localhost:8080/api/score/chess
+#
+#GET http://localhost:8080/api/comment/chess

@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    line-height: 60px;
+    z-index: 2;
+}
+
+main {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    bottom: 40px;
+    width: 100%;
+    background-color: #cfcece;
+    z-index: 1;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    z-index: 2;
+}
+
+.board {
+    position: absolute;
+    right: 100px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: calc(90*8px);
+    height: calc(90*8px);
+    outline: 3px solid #514848;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tile {
+    width: 90px;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image {
+    width: 70px;
+    height: 70px;
+    position: relative;
+    user-select: none;
+}
+
+.black {
+    background-color: #2b2a2a;
+}
+
+.white {
+    background-color: white;
+}
+
+.selected {
+    background-color: #919191;
+}
+
+.available {
+    background-color: #e4e452;
+}
+
+.players {
+    position: absolute;
+    left: 40px;
+    /*outline: 3px solid #514848;*/
+    top: 50%;
+    width: 800px;
+    height: 600px;
+    transform: translateY(-50%);
+}
+
+.player1,
+.player2 {
+    position: absolute;
+    outline: 3px solid #514848;
+    width: 740px;
+    height: 255px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.player1 {
+    color: black;
+    top: 30px;
+    left: 30px;
+}
+
+.player2 {
+    color: white;
+    bottom: 30px;
+    left: 30px;
+}
+
+.winner {
+    position: absolute;
+    width: 300px;
+    height: 200px;
+    right: 260px;
+    top: 400px;
+}

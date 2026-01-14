@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="88ed2641-7264-458c-a552-2bf960fafe8a" name="Changes" comment="Chess JPA + REST">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/uiDesigner.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/design/diagram.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/SpringClient.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/entity/Comment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/entity/Rating.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/entity/Score.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/consoleui/ConsoleUI.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/core/Board.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/core/CheckmateChecker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/core/Color.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/core/Coordinates.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/core/Game.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/core/GameState.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/core/GameStateChecker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/core/PieceFactory.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/core/Player.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/core/StalemateChecker.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/core/Tile.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/pieces/Bishop.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/pieces/King.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/pieces/Knight.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/pieces/Pawn.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/pieces/Piece.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/pieces/Queen.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/game/chess/pieces/Rook.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/server/GameStudioServer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/server/webservice/CommentServiceRest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/server/webservice/RatingServiceRest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/server/webservice/ScoreServiceRest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/service/CommentException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/service/CommentService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/service/CommentServiceJDBC.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/service/CommentServiceJPA.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/service/CommentServiceRestClient.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/service/RatingException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/service/RatingService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/service/RatingServiceJDBC.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/service/RatingServiceJPA.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/service/RatingServiceRestClient.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/service/ScoreException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/service/ScoreService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/service/ScoreServiceJDBC.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/service/ScoreServiceJPA.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/sk/tuke/gamestudio/service/ScoreServiceRestClient.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/BoardTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/CommentServiceTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/GameStateTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/PieceTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/RatingServiceTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/ScoreServiceTest.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2coXqSBhaGiuySWqA1We9II5Yxw" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "Spring Boot.GameStudioServer.executor": "Run",
+    "Spring Boot.SpringClient.executor": "Run",
+    "WebServerToolWindowFactoryState": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/TUKE/SecondYearSecondSem/Chess/gamestudio-8113/Chess",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors.Console Font",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "postgresql"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\TUKE\SecondYearSecondSem\KP\Chess\Chess\src\main\java\sk\tuke\gamestudio" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.SpringClient">
+    <configuration name="ScoreServiceTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Chess" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="ScoreServiceTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GameStudioServer" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="Chess" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="sk.tuke.gamestudio.server.GameStudioServer" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="sk.tuke.gamestudio.server.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SpringClient" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="Chess" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="sk.tuke.gamestudio.SpringClient" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="sk.tuke.gamestudio.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.SpringClient" />
+        <item itemvalue="Spring Boot.GameStudioServer" />
+        <item itemvalue="JUnit.ScoreServiceTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-18abd8497189-intellij.indexing.shared.core-IU-241.14494.240" />
+        <option value="bundled-js-predefined-1d06a55b98c1-74d2a5396914-JavaScript-IU-241.14494.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="88ed2641-7264-458c-a552-2bf960fafe8a" name="Changes" comment="" />
+      <created>1708779097098</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1708779097098</updated>
+      <workItem from="1708779097945" duration="14473000" />
+      <workItem from="1708889430669" duration="2832000" />
+      <workItem from="1708943842673" duration="4518000" />
+      <workItem from="1708972881285" duration="28000" />
+      <workItem from="1708978086067" duration="581000" />
+      <workItem from="1709064258538" duration="4545000" />
+      <workItem from="1709199593931" duration="7147000" />
+      <workItem from="1709294520162" duration="4226000" />
+      <workItem from="1709386415345" duration="14494000" />
+      <workItem from="1709551658165" duration="11000" />
+      <workItem from="1709552134724" duration="133000" />
+      <workItem from="1709654749463" duration="524000" />
+      <workItem from="1710237502793" duration="23511000" />
+      <workItem from="1710325368706" duration="643000" />
+      <workItem from="1710328440211" duration="18000" />
+      <workItem from="1710332268679" duration="3909000" />
+      <workItem from="1710336200870" duration="507000" />
+      <workItem from="1710339306048" duration="84000" />
+      <workItem from="1710339449225" duration="3444000" />
+      <workItem from="1710407046219" duration="5247000" />
+      <workItem from="1710587285031" duration="12320000" />
+      <workItem from="1710685836490" duration="1117000" />
+      <workItem from="1710764905387" duration="3723000" />
+      <workItem from="1710771998501" duration="234000" />
+      <workItem from="1710777703660" duration="1714000" />
+      <workItem from="1710841447034" duration="643000" />
+      <workItem from="1710932061909" duration="43062000" />
+      <workItem from="1711005080449" duration="5579000" />
+      <workItem from="1712510209232" duration="4836000" />
+      <workItem from="1712583018387" duration="3564000" />
+      <workItem from="1712602333682" duration="6330000" />
+      <workItem from="1712685978720" duration="11065000" />
+      <workItem from="1712701721516" duration="182000" />
+      <workItem from="1712735257901" duration="68000" />
+      <workItem from="1712735483609" duration="9147000" />
+      <workItem from="1712764217030" duration="21692000" />
+      <workItem from="1712825055268" duration="3425000" />
+      <workItem from="1712828787053" duration="744000" />
+      <workItem from="1713020592454" duration="651000" />
+      <workItem from="1713182056395" duration="1175000" />
+      <workItem from="1713348030755" duration="939000" />
+      <workItem from="1713432521913" duration="2221000" />
+      <workItem from="1713440287714" duration="23000" />
+      <workItem from="1713442674556" duration="175000" />
+      <workItem from="1714760976980" duration="185000" />
+      <workItem from="1714998560149" duration="1310000" />
+      <workItem from="1715002391949" duration="679000" />
+    </task>
+    <task id="LOCAL-00001" summary="checkmate - fixed">
+      <option name="closed" value="true" />
+      <created>1712602471471</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1712602471471</updated>
+    </task>
+    <task id="LOCAL-00002" summary="king on attacked square - fixed">
+      <option name="closed" value="true" />
+      <created>1712602493193</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1712602493193</updated>
+    </task>
+    <task id="LOCAL-00003" summary="score JDBC - added">
+      <option name="closed" value="true" />
+      <created>1712604153469</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1712604153469</updated>
+    </task>
+    <task id="LOCAL-00004" summary="score JDBC implementation - added">
+      <option name="closed" value="true" />
+      <created>1712604177502</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1712604177502</updated>
+    </task>
+    <task id="LOCAL-00005" summary="score JPA - added">
+      <option name="closed" value="true" />
+      <created>1712686329999</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1712686329999</updated>
+    </task>
+    <task id="LOCAL-00006" summary="score JPA implementation - added">
+      <option name="closed" value="true" />
+      <created>1712686352184</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1712686352184</updated>
+    </task>
+    <task id="LOCAL-00007" summary="comment JPA - added">
+      <option name="closed" value="true" />
+      <created>1712736894849</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1712736894849</updated>
+    </task>
+    <task id="LOCAL-00008" summary="score rest/rest client - added">
+      <option name="closed" value="true" />
+      <created>1712788006997</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1712788006997</updated>
+    </task>
+    <task id="LOCAL-00009" summary="rating rest/rest client - added">
+      <option name="closed" value="true" />
+      <created>1712788023905</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1712788023905</updated>
+    </task>
+    <task id="LOCAL-00010" summary="comment rest/rest client - added">
+      <option name="closed" value="true" />
+      <created>1712788035086</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1712788035086</updated>
+    </task>
+    <task id="LOCAL-00011" summary="services game implementation - added">
+      <option name="closed" value="true" />
+      <created>1712788082013</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1712788082013</updated>
+    </task>
+    <task id="LOCAL-00012" summary="Chess JPA + REST">
+      <option name="closed" value="true" />
+      <created>1712788183414</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1712788183414</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="checkmate - fixed" />
+    <MESSAGE value="king on attacked square - fixed" />
+    <MESSAGE value="score JDBC - added" />
+    <MESSAGE value="score JDBC implementation - added" />
+    <MESSAGE value="score JPA - added" />
+    <MESSAGE value="score JPA implementation - added" />
+    <MESSAGE value="comment JPA - added" />
+    <MESSAGE value="score rest/rest client - added" />
+    <MESSAGE value="rating rest/rest client - added" />
+    <MESSAGE value="comment rest/rest client - added" />
+    <MESSAGE value="services game implementation - added" />
+    <MESSAGE value="Chess JPA + REST" />
+    <option name="LAST_COMMIT_MESSAGE" value="Chess JPA + REST" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.ArrayIndexOutOfBoundsException" package="java.lang" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.StackOverflowError" package="java.lang" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+    <watches-manager>
+      <configuration name="Application">
+        <watch expression="((Board)this).board" language="JAVA" custom="sk.tuke.gamestudio.game.chess.core.Board" />
+      </configuration>
+    </watches-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
